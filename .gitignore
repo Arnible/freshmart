@@ -1,0 +1,17 @@
+# Local environment overrides
+/api/config.local.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Node modules (if added later)
+node_modules/
+
+# Logs and runtime files
+*.log
+*.cache

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -)",
+      "Bash(python \"C:/Users/ROLLEN/AppData/Local/Temp/claude/C--Users-ROLLEN-OneDrive-Desktop-jesaka/db4f16ef-e326-4f57-80af-56c68d275ca1/scratchpad/patch1.py\")",
+      "Bash(python \"C:/Users/ROLLEN/AppData/Local/Temp/claude/C--Users-ROLLEN-OneDrive-Desktop-jesaka/db4f16ef-e326-4f57-80af-56c68d275ca1/scratchpad/patch2.py\")",
+      "Bash(cp \"C:/Users/ROLLEN/AppData/Local/Temp/claude/C--Users-ROLLEN-OneDrive-Desktop-jesaka/db4f16ef-e326-4f57-80af-56c68d275ca1/scratchpad/router.php\" ./_devrouter.php)",
+      "Bash(/c/xampp/php/php.exe -S 127.0.0.1:8099 -t . _devrouter.php)",
+      "Bash(curl -s http://127.0.0.1:8099/api/health)",
+      "Bash(curl -s http://127.0.0.1:8099/api/settings/public)",
+      "Bash(/c/xampp/mysql/bin/mysqladmin.exe -u root shutdown)",
+      "Bash(taskkill //F //IM php.exe)",
+      "Bash(/c/xampp/mysql/bin/mysqladmin.exe -u root ping)"
+    ]
+  }
+}
